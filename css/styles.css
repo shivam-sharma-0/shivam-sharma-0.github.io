@@ -320,6 +320,22 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .section__head { margin-bottom: 24px; }
 .section__head h2 { font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.1; }
 .section__head p { margin-top: 8px; color: var(--text-2); font-size: 16.5px; }
+.section__head .promo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 7px 14px 7px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent);
+  background: var(--ok-soft);
+  color: var(--ok);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.promo__icon { display: grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--ok); color: var(--surface); }
+.promo__icon svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 
 .bento {
   display: grid;
@@ -970,6 +986,8 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .tile--edu { flex-direction: row; align-items: center; gap: 18px; }
 .tile--edu > div { display: flex; flex-direction: column; gap: 4px; }
 .tile--edu p { font-size: 14.5px; }
+.tile--edu .edu__next { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.pill { display: inline-block; margin-left: 6px; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600; letter-spacing: 0; vertical-align: 2px; }
 .edu__icon { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--accent-soft); color: var(--accent); }
 .edu__icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
