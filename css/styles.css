@@ -960,6 +960,7 @@ code { font-family: var(--mono); font-size: 0.9em; }
 
 .skill-group { gap: 16px; }
 .skill-group ul { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.skill-group ul.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }
 .skill { display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; }
 .skill__icon { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 9px; background: var(--tile); border: 1px solid var(--line); box-sizing: border-box; }
 .skill__icon img { width: 18px; height: 18px; }
@@ -1033,6 +1034,7 @@ code { font-family: var(--mono); font-size: 0.9em; }
   .islet__text, .github__text { flex-direction: column; align-items: flex-start; }
   .github__text .arrow-btn { display: none; }
   .tile--edu { align-items: flex-start; }
+  .skill-group ul.cols-2 { grid-template-columns: minmax(0, 1fr); }
   .contact__actions .btn { width: 100%; }
   .footer__inner { flex-direction: column; }
 }
