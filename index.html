@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shivam Sharma · Java Full Stack Developer</title>
-<meta name="description" content="Shivam Sharma, Java Full Stack Developer with 2.7 years of experience in Java, Spring Boot, Kafka and React. Open to Java Backend and Full Stack roles in Delhi NCR.">
+<meta name="description" content="Shivam Sharma, Java Full Stack Developer with 2.5+ years of experience in Java, Spring Boot, Kafka and React. Open to Java Backend and Full Stack roles in Delhi NCR.">
 <meta name="theme-color" content="#0A0B0D" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F5F4EF" media="(prefers-color-scheme: light)">
 <meta property="og:type" content="website">
@@ -50,7 +50,7 @@
       <div class="bento">
 
         <article class="tile tile--intro span-2 row-2" data-reveal>
-          <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to work · Can join in a week</p>
+          <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to work · Notice period 15–30 days</p>
           <div class="intro">
             <h1 class="intro__name">Hi, I'm Shivam Sharma.</h1>
             <p class="intro__role">Java Full Stack Developer</p>
@@ -75,13 +75,13 @@
 
         <article class="tile tile--profile row-2" id="profile" data-reveal>
           <div class="editor__bar" aria-hidden="true"><i></i><i></i><i></i><span>Developer.java</span></div>
-          <pre class="editor" aria-label="Developer profile: Shivam Sharma, Java Full Stack, 2.7 years, Java, Spring, Kafka, React, can join in a week"><code id="profile-code">var me = Developer.builder()
+          <pre class="editor" aria-label="Developer profile: Shivam Sharma, Java Full Stack, 2.5+ years, Java, Spring, Kafka, React, notice period 15 to 30 days"><code id="profile-code">var me = Developer.builder()
   .name("Shivam Sharma")
   .role("Java Full Stack")
-  .years(2.7)
+  .experience("2.5+ years")
   .stack("Java", "Spring",
          "Kafka", "React")
-  .joins("in a week")
+  .notice("15-30 days")
   .build();
 
 hire(me);</code></pre>
@@ -94,7 +94,7 @@ hire(me);</code></pre>
 
         <article class="tile tile--stat tile--meter m-half" data-reveal>
           <span class="tile__label">Experience</span>
-          <p class="stat"><span data-count="2.7" data-decimals="1">2.7</span><small>yrs</small></p>
+          <p class="stat"><span data-count="2.5" data-decimals="1" data-suffix="+">2.5+</span><small>yrs</small></p>
           <p class="tile__sub">of Java and Spring Boot</p>
           <div class="since" aria-hidden="true"><span>May 2024</span><span class="since__bar"><i></i></span><span>Now</span></div>
         </article>
@@ -371,6 +371,34 @@ public void onAck(Ack ack) {
 
       <div class="bento">
 
+        <article class="tile tile--vision span-4" data-reveal>
+          <div class="vision__text">
+            <span class="tile__label">Computer vision · 2026</span>
+            <h3>AI Bag Counter</h3>
+            <p>A camera watches the cement packing belt. A YOLOv8 model finds each bag, and a tracker counts it once when it crosses a line. I moved the whole thing from Python to pure Java.</p>
+            <ul class="ticks">
+              <li>ONNX model checked against PyTorch, max difference 0.001</li>
+              <li>Picks the fastest engine at start: NVIDIA GPU, Intel GPU or CPU</li>
+              <li>Calls OpenVINO's C library straight from Java (FFM API)</li>
+              <li>Reconnects to the camera by itself and records clips</li>
+            </ul>
+            <ul class="chips" aria-label="Tech stack"><li>Java 25</li><li>Spring Boot</li><li>YOLOv8</li><li>ONNX Runtime</li><li>OpenVINO</li><li>JavaCV</li></ul>
+          </div>
+          <div class="viz viz--flow vision__viz" aria-hidden="true">
+            <span class="flow-row">
+              <span class="flow-chip" style="--d:0s">camera</span><span class="flow-arrow"></span>
+              <span class="flow-chip" style="--d:.6s">YOLOv8</span><span class="flow-arrow"></span>
+              <span class="flow-chip" style="--d:1.2s">NMS</span>
+            </span>
+            <span class="flow-row flow-row--turn">
+              <span class="flow-turn"></span>
+              <span class="flow-chip" style="--d:1.8s">IoU tracker</span><span class="flow-arrow"></span>
+              <span class="flow-chip flow-chip--end" style="--d:2.4s">+1 bag</span>
+            </span>
+            <span class="vision__meta">~25 ms per frame · ~44 frames/s on a laptop CPU</span>
+          </div>
+        </article>
+
         <article class="tile tile--rendra span-3 row-2" data-reveal>
           <div class="rendra__text">
             <span class="tile__label">AI app builder · 2026</span>
@@ -511,12 +539,13 @@ public void onAck(Ack ack) {
           </ul>
         </div>
         <div class="tile skill-group span-2" data-reveal>
-          <span class="tile__label">AI / LLM</span>
+          <span class="tile__label">AI / ML</span>
           <ul>
             <li class="skill"><span class="skill__icon"><img src="assets/icons/spring.svg" alt="" width="18" height="18"></span>Spring AI</li>
             <li class="skill"><span class="skill__icon skill__icon--glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z"/></svg></span>OpenAI-compatible LLM APIs</li>
             <li class="skill"><span class="skill__icon skill__icon--glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>Ollama (Local LLMs)</li>
             <li class="skill"><span class="skill__icon skill__icon--glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3H6v18h6"/><path d="M13 3l5 5v2"/><circle cx="16.5" cy="15.5" r="3"/><path d="M18.7 17.7L21 20"/></svg></span>Retrieval-Augmented Generation (RAG)</li>
+            <li class="skill"><span class="skill__icon skill__icon--glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>Computer Vision (YOLOv8, ONNX Runtime, OpenVINO)</li>
           </ul>
         </div>
         <div class="tile skill-group" data-reveal>
@@ -550,9 +579,9 @@ public void onAck(Ack ack) {
           <div>
             <span class="tile__label">Education</span>
             <h4>Master of Computer Applications (MCA) <span class="pill">Pursuing</span></h4>
-            <p>Manipal Academy of Higher Education (Online)</p>
+            <p>Manipal Academy of Higher Education (Online) · Jan 2026 – Dec 2027</p>
             <h4 class="edu__next">Bachelor of Computer Applications (BCA)</h4>
-            <p>Maharaja Agrasen Himalayan Garhwal University · 2019 – 2022</p>
+            <p>Maharaja Agrasen Himalayan Garhwal University · Jul 2019 – Jun 2022</p>
           </div>
         </div>
         <div class="tile tile--edu span-2" data-reveal>
@@ -572,7 +601,7 @@ public void onAck(Ack ack) {
       <div class="tile tile--contact" data-reveal>
         <span class="tile__label">Contact</span>
         <h2>Let's talk</h2>
-        <p>I'm open to Java Backend and Full Stack roles in Delhi NCR. I can join within a week.</p>
+        <p>I'm open to Java Backend and Full Stack roles in Delhi NCR. My notice period is 15–30 days.</p>
         <div class="contact__actions">
           <a class="btn btn--primary btn--lg" href="mailto:pndtshivam01@gmail.com">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>

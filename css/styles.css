@@ -760,6 +760,15 @@ code { font-family: var(--mono); font-size: 0.9em; }
   gap: clamp(24px, 4vw, 56px);
 }
 .lbms__text { display: flex; flex-direction: column; gap: 12px; }
+.tile--vision {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+.vision__text { display: flex; flex-direction: column; gap: 12px; }
+.vision__viz { height: auto; min-height: 190px; gap: 18px; }
+.vision__meta { position: relative; font: 400 11.5px var(--mono); color: var(--text-3); }
 .timer {
   display: inline-flex;
   align-items: center;
@@ -1028,7 +1037,7 @@ code { font-family: var(--mono); font-size: 0.9em; }
   .bento { gap: 12px; }
   .bento > .tile { grid-column: span 2; grid-row: auto; }
   .bento > .m-half { grid-column: span 1; }
-  .tile--plms, .tile--lbms, .tile--rendra { grid-template-columns: minmax(0, 1fr); }
+  .tile--plms, .tile--lbms, .tile--rendra, .tile--vision { grid-template-columns: minmax(0, 1fr); }
   .tile--intro { min-height: 0; }
   .intro__cta .btn { flex: 1 1 auto; }
   .tile--stat { min-height: 168px; }
